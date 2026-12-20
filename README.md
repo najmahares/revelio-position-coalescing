@@ -64,4 +64,4 @@ I only use earlier observations when assigning IDs. This keeps future informatio
 
 ## What i learnt
 
-I learnt the importance of understanding the data and the problem before deciding how to approach it. I started by looking at how profile entries changed over time and what information was available for matching, so I could build the matching logic around the actual data rather than making assumptions about how positions should look.
+I learnt the importance of understanding the data and the problem before deciding how to approach it. I started by looking at how profile entries changed over time and what information was available for matching, so I could build the matching logic around the data that i was presented with.
