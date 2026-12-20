@@ -1,0 +1,32 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+
+# Temporary DuckDB and processing files
+*.duckdb
+*.duckdb.tmp
+/tmp/
+*.tmp
+
+# Source datasets
+revelio-assignment/data/
+**/assignment/*.parquet
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output
+output/
+
+# Local editor settings
+.vscode/
